@@ -8,7 +8,7 @@ This course provides a detailed coverage of Bayesian inferential methods and the
 
 ## Class Information
 
-* **Syllabus:** [Spring 2026](/pdf/E6100syllabus.pdf)
+* **Syllabus:** [Spring 2027](/pdf/E6100syllabus.pdf)
 * **Discord:** [Econ Hub](https://discord.gg/SsrNPEeP2P)
 * **YouTube:** [Business School 101](https://www.youtube.com/@BusinessSchool101)
 
